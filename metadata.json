@@ -1,0 +1,6 @@
+{
+  "name": "Lucky Draw Wheel",
+  "description": "具有物理減速邏輯與動態扇形設定的精美抽籤大轉盤，附帶中獎彩帶慶祝特效。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
